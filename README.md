@@ -1,0 +1,2 @@
+# CodeAlpha_eventsystem
+Event Registration System is a web application built with Django and Django REST Framework that enables users to browse events, register for them, and manage their registrations. The system allows event organizers to create and manage events, while administrators can oversee users, registrations, and event details through an admin dashboard. It demonstrates backend development concepts such as RESTful APIs, authentication, database management, and CRUD operations.
